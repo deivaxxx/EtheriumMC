@@ -15,7 +15,7 @@ Most plugins have a multithreaded Folia compatibility setting, I'm building an A
 > - ✔️**EtheriumMC 26.2** – stable version
 > - ✔️**EtheriumMC 26.3** – stable version
 
-> - ⚙️**EtheriumMC 26.3 Perfomace Folia core** – a new update is in the works
+> - ⚙️**EtheriumMC 26.3 Perfomace Folia core** – december/january 2027
 
 # ⚙️ Features
 - **Full availability of Bukkit/Paper plugins**
